@@ -11,8 +11,8 @@
 <p>For the purposes of this Privacy Policy:</p>
 <ul>
 <li><p><strong>Account</strong> means a unique account created for You to access Our Service or parts of Our Service.</p></li>
-<li><p><strong>Application</strong> refers to Gym Pro – Workout Tracker, the software program provided by the Company.</p></li>
-<li><p><strong>Company</strong> (referred to as either &quot;the Company&quot;, &quot;We&quot;, &quot;Us&quot; or &quot;Our&quot; in this Privacy Policy) refers to Gym Pro – Workout Tracker.</p></li>
+<li><p><strong>Application</strong> refers to Gym Pro: Opengym Based Tracker, the software program provided by the Company.</p></li>
+<li><p><strong>Company</strong> (referred to as either &quot;the Company&quot;, &quot;We&quot;, &quot;Us&quot; or &quot;Our&quot; in this Privacy Policy) refers to Gym Pro: Opengym Based Tracker.</p></li>
 <li><p><strong>Country/State</strong> refers to Maryland, United States.</p></li>
 <li><p><strong>Device</strong> means any device that can access the Service, such as a cell phone, digital tablet, or wearable.</p></li>
 <li><p><strong>Health Data</strong> means any data accessed, collected, or written through Android Health Connect or device sensors relating to Your physical activity, exercise sessions, or body measurements (such as exercise logs and body weight).</p></li>
