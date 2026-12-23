@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+  <title>RHUTA Studio · 如他</title>
+  <circle cx="80" cy="80" r="79" fill="#e4ebcf"/>
+  <circle cx="111" cy="39" r="10" fill="#b75b39"/>
+  <g stroke="#244b39" fill="none" stroke-width="6.2" stroke-linecap="round" stroke-linejoin="round">
+    <!-- 如 -->
+    <path d="M39 22 C40 34 45 44 45 59 Q44 80 46 91"/>
+    <path d="M61 31 C47 36 30 31 29 49 Q28 57 33 65 M25 61 C32 51 46 56 55 49 Q59 46 57 33"/>
+    <path transform="translate(-1 -2)" d="M59 58 V72 C59 86 78 85 78 71 V57 M59 65 Q69 63 78 65"/>
+    <!-- 他 -->
+    <path transform="translate(3 2)" d="M84 70 Q99 80 95 92 Q94 118 97 135 M95 92 Q90 99 81 103"/>
+    <path transform="translate(3 2)" d="M113 87 Q94 85 113 71 L119 67 Q148 84 127 87 M113 72 V104 Q113 118 136 118 M126 72 V113"/>
+  </g>
+  <path fill="#244b39" d="M24 85 Q31 120 65 134 C69 136 66 141 62 140 Q27 128 22 86 Q22 82 24 85Z"/>
+</svg>
